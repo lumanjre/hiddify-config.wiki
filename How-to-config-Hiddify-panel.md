@@ -5,7 +5,8 @@
 
 فرض بر این است:
 
-۱. شما سروری را انتخاب نموده اید که آیپی آن تمیز است. نحوه [تست آیپی سرور](https://github.com/lumanjre/hiddify-config/wiki/How-to-ensure-your-server-IP-is-clean) جهت اطمینان از تمیز بودن آن را حتما بررسی نمایید.
+۱. شما سروری را انتخاب نموده اید که آیپی آن تمیز است. جهت اطمیناناز این موضوع، نحوه [تست آیپی سرور](https://github.com/lumanjre/hiddify-config/wiki/How-to-ensure-your-server-IP-is-clean) را مطالعه فرمایید. 
+
 
 ۲. شما پنل را با استفاده از روش های گفته شده در صفحه [راهنمای نصب](https://github.com/hiddify/hiddify-config/wiki#%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C-%D9%86%D8%B5%D8%A8) با موفقیت به انتها رسانیده اید. 
 
