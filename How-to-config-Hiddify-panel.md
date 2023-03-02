@@ -98,11 +98,14 @@
 
 ### تنظیمات ادمین
 
-![Uploading Screenshot_20230302_105336.png…]()
+![Screenshot_20230302_105336](https://user-images.githubusercontent.com/125398461/222460951-76e380f6-388b-4fde-85de-402c5d54edb3.png)
+
+
 
 
 ### شخصی سازی صفحه کاربران
-![Uploading Screenshot_20230302_105500.png…]()
+
+![Screenshot_20230302_105500](https://user-images.githubusercontent.com/125398461/222460837-fde17c2b-4da4-4392-a5fd-177fd8c3fc69.png)
 
 
 ### تنظیمات عمومی
