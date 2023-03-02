@@ -167,8 +167,7 @@
 
 
 ### تنظیمات پروکسی
-
-![Screenshot_20230302_110030](https://user-images.githubusercontent.com/125398461/222460256-3c7cb8fe-563b-4be9-b0e9-cd96907b6a57.png)
+‌در این بخش می‌توانید 
 
 
 ### دامین فرانتینگ
@@ -191,7 +190,7 @@
 
 
 ### تنظیمات پیشرفته
-![Screenshot_20230302_111023](https://user-images.githubusercontent.com/125398461/222460013-5a3d606e-ff5d-4f42-910e-8dcce4309489.png)
+
 
 
 ## اقدامات
