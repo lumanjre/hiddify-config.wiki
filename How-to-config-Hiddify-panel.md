@@ -94,6 +94,50 @@
 ![Screenshot_20230302_103840](https://user-images.githubusercontent.com/125398461/222358344-81dd440f-2904-4a06-a814-b9256adf72c6.png)
 
 ## تنظیمات
+
+
 ### تنظیمات ادمین
 
+![Uploading Screenshot_20230302_105336.png…]()
 
+
+### شخصی سازی صفحه کاربران
+![Uploading Screenshot_20230302_105500.png…]()
+
+
+### تنظیمات عمومی
+
+![Screenshot_20230302_105854](https://user-images.githubusercontent.com/125398461/222460287-cab24125-db9a-482c-ab61-ba4ebcd6fa98.png)
+
+
+### تنظیمات پروکسی
+
+![Screenshot_20230302_110030](https://user-images.githubusercontent.com/125398461/222460256-3c7cb8fe-563b-4be9-b0e9-cd96907b6a57.png)
+
+
+### دامین فرانتینگ
+
+![Screenshot_20230302_110212](https://user-images.githubusercontent.com/125398461/222460243-dd2a1a62-7e53-477e-8ce5-946fa73af8bb.png)
+
+### پروکسی تلگرام
+![Screenshot_20230302_110726](https://user-images.githubusercontent.com/125398461/222460206-c2c60e84-9c1c-408a-a310-0c85a4380a1c.png)
+
+
+### تنظیمات HTTP
+![Screenshot_20230302_110802](https://user-images.githubusercontent.com/125398461/222460091-756f9f9d-a9c5-4bf8-97a0-e652aa4adacd.png)
+
+### تنظیمات TLS
+![Screenshot_20230302_110901](https://user-images.githubusercontent.com/125398461/222460056-e5825450-bbc8-4931-9b55-eb757b9df86f.png)
+
+
+### تنظیمات Shadowsocks
+![Screenshot_20230302_110948](https://user-images.githubusercontent.com/125398461/222460033-440325c8-cb2c-47d6-95ac-7e4267ceecff.png)
+
+
+### تنظیمات پیشرفته
+![Screenshot_20230302_111023](https://user-images.githubusercontent.com/125398461/222460013-5a3d606e-ff5d-4f42-910e-8dcce4309489.png)
+
+
+## اقدامات
+
+![Screenshot_20230302_180949](https://user-images.githubusercontent.com/125398461/222459957-20e6f58f-a908-4342-9367-784412f63353.png)
