@@ -13,6 +13,6 @@
 
 [استفاده بهینه دامنه‌ها در پنل هایدیفای](https://github.com/lumanjre/hiddify-config/wiki/%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A8%D9%87%DB%8C%D9%86%D9%87-%D8%A7%D8%B2-%D8%AF%D8%A7%D9%85%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%AF%D8%B1-%D9%BE%D9%86%D9%84-%D9%87%D8%A7%DB%8C%D8%AF%DB%8C%D9%81%D8%A7%DB%8C)
 
-[CDN نحوه استفاده از خدمات](https://github.com/lumanjre/hiddify-config/wiki/CDN-%D9%86%D8%AD%D9%88%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA)
+[نحوه استفاده از خدمات CDN](https://github.com/lumanjre/hiddify-config/wiki/CDN-%D9%86%D8%AD%D9%88%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA)
 
 ***
