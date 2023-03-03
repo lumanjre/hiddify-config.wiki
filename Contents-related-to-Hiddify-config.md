@@ -1,7 +1,7 @@
 <div dir="rtl">
 
-***
 در این صفحه می توانید لینک تمامی مطالب مرتط با پیکربندی پنل هایدیفای را ملاحظه فرمایید
+***
 
 [نحوه پیکربندی پنل هایدیفای](https://github.com/lumanjre/hiddify-config/wiki/How-to-config-Hiddify-panel)
 
