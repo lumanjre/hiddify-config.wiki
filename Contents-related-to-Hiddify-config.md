@@ -10,5 +10,5 @@
 
 [نحوه ثبت دامنه](https://github.com/lumanjre/hiddify-config/wiki/How-to-register-your-domain)
 
-[استفاده بهینه دامین](https://github.com/lumanjre/hiddify-config/wiki/How-to-use-different-domains-in-Hiddify-panel)
+[استفاده بهینه دامنه‌ها در پنل هایدیفای](https://github.com/lumanjre/hiddify-config/wiki/How-to-use-different-domains-in-Hiddify-panel)
 ***
