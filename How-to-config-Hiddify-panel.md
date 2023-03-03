@@ -2,7 +2,7 @@
 <div dir="rtl">
 
 ***
-a   b x &nbsp&nbsp&nbsp y
+a   b x &nbsp;&nbsp;&nbsp; y
 
 ***
 
