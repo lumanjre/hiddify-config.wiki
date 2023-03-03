@@ -15,4 +15,6 @@
 
 [نحوه استفاده از خدمات CDN](https://github.com/lumanjre/hiddify-config/wiki/CDN-%D9%86%D8%AD%D9%88%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA)
 
+[نحوه استفاده از اپ‌های کلاینت جهت اتصال به سرور](https://github.com/lumanjre/hiddify-config/wiki/%D9%86%D8%AD%D9%88%D9%87-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%A7%D8%B2-%D8%A7%D9%BE%E2%80%8C%D9%87%D8%A7%DB%8C-%DA%A9%D9%84%D8%A7%DB%8C%D9%86%D8%AA-%D8%AC%D9%87%D8%AA-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D8%A8%D9%87-%D8%B3%D8%B1%D9%88%D8%B1)
+
 ***
