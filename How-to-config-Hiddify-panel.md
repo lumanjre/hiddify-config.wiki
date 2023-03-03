@@ -2,7 +2,7 @@
 <div dir="rtl">
 
 ***
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+[مقدمات](https://github.com/lumanjre/hiddify-config/wiki/How-to-config-Hiddify-panel#%D9%85%D9%82%D8%AF%D9%85%D8%A7%D8%AA)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[شروع پیکربندی پنل](https://github.com/lumanjre/hiddify-config/wiki/How-to-config-Hiddify-panel#%D8%B4%D8%B1%D9%88%D8%B9-%D9%BE%DB%8C%DA%A9%D8%B1%D8%A8%D9%86%D8%AF%DB%8C-%D9%BE%D9%86%D9%84)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[ادمین](https://github.com/lumanjre/hiddify-config/wiki/How-to-config-Hiddify-panel#%D8%A7%D8%AF%D9%85%DB%8C%D9%86)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[کاربران](https://github.com/lumanjre/hiddify-config/wiki/How-to-config-Hiddify-panel#%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%A7%D9%86)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[دامنه‌ها](https://github.com/lumanjre/hiddify-config/wiki/How-to-config-Hiddify-panel#%D8%AF%D8%A7%D9%85%D9%86%D9%87%D9%87%D8%A7)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[پروکسی](https://github.com/lumanjre/hiddify-config/wiki/How-to-config-Hiddify-panel#%D9%BE%D8%B1%D9%88%DA%A9%D8%B3%DB%8C-%D9%87%D8%A7)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[تنظیمات]( https://github.com/lumanjre/hiddify-config/wiki/How-to-config-Hiddify-panel#%D8%AA%D9%86%D8%B8%DB%8C%D9%85%D8%A7%D8%AA)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[اقدامات](https://github.com/lumanjre/hiddify-config/wiki/How-to-config-Hiddify-panel#%D8%A7%D9%82%D8%AF%D8%A7%D9%85%D8%A7%D8%AA);&nbsp;&nbsp;&nbsp;&nbsp;[پشتیبان‌گیری]( https://github.com/lumanjre/hiddify-config/wiki/How-to-config-Hiddify-panel#%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86%DA%AF%DB%8C%D8%B1%DB%8C)
 
 ***
 
@@ -246,6 +246,7 @@
 ### تنظیمات Shadowsocks
 
 شادوساکس FakeTLS یک روش مبهم سازی ساده هست که دیتا را در بسته TLS کپسوله میکند تا فیلترچی فریب بخورد.
+
 ![Screenshot_20230302_110948](https://user-images.githubusercontent.com/125398461/222460033-440325c8-cb2c-47d6-95ac-7e4267ceecff.png)
 
 در اینجا یکی از الگوریتم‌های این پروتکل با عنوان obfs ساده قابل فعالسازی است که توصیه نمی‌گردد. 
